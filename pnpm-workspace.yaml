@@ -2,3 +2,5 @@ packages:
   - "apps/*"
   - "packages/*"
 minimumReleaseAge: 1440
+overrides:
+  qs: 6.16.1
